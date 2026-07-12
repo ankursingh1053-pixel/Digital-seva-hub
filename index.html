@@ -167,6 +167,21 @@
             color: #ff9933;
         }
     </style>
+    <style>
+    /* Mobile ke liye layout adjust karna */
+    @media (max-width: 600px) {
+        body { padding: 10px; }
+        .container { width: 100% !important; }
+        h1 { font-size: 24px; }
+        /* Buttons ko bada karna taaki anguthe se click ho sake */
+        button, a { padding: 12px 20px; display: block; margin-bottom: 5px; }
+    }
+    
+    /* PC/Desktop ke liye design */
+    @media (min-width: 601px) {
+        .container { max-width: 800px; margin: auto; }
+    }
+</style>
 </head>
 <body>
 
